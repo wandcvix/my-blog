@@ -1,0 +1,7 @@
+baseURL = 'https://ayberkayalar.github.io/'
+languageCode = 'en-us'
+title = 'Merhaba'
+theme = "PaperMod"
+
+[params]	
+	defaultTheme = "auto"

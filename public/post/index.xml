@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Merhaba</title>
+    <link>http://localhost:1313/post/</link>
+    <description>Recent content in Posts on Merhaba</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 24 Dec 2025 14:04:22 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Day</title>
+      <link>http://localhost:1313/post/introduction/</link>
+      <pubDate>Wed, 24 Dec 2025 14:04:22 +0300</pubDate>
+      <guid>http://localhost:1313/post/introduction/</guid>
+      <description>&lt;h2 id=&#34;starting-with-introducing&#34;&gt;Starting With Introducing&lt;/h2&gt;
+&lt;p&gt;Hello my name is Ayberk. You can find my blog &lt;a href=&#34;http://localhost:1313/post/introduction/&#34;&gt;here&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This is the first day i am writing a blog. When you use two or more headings, GitHub automatically generates a table of contents that you can access by clicking  within the file header. Each heading title is listed in the table of contents and you can click a title to navigate to the selected section.&lt;/p&gt;
+&lt;h2 id=&#34;this-is-not-priority&#34;&gt;This is Not Priority&lt;/h2&gt;
+&lt;p&gt;If custom autolink references are configured for a repository, then references to external resources, like a JIRA issue or Zendesk ticket, convert into shortened links. To know which autolinks are available in your repository, contact someone with admin permissions to the repository. For more information, see&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
